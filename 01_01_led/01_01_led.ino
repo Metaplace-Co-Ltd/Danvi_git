@@ -1,13 +1,7 @@
-/*
-The Mecanum-wheel AI robot "DanVI,"
-Developed by: Metaplace Co., Ltd.(T.033-252-4787)
-BuiltIn(ATMEGA32U4-MU) 
-PCB_ver 2.0
-SMC(6850)MOTER
-*/
 
-// 디지털핀 번호 정의
-// LED가 연결된 핀 번호는 디지털 핀 13번으로 설정
+//수정함
+
+
 #define led_pin 13
 
 // setup() 함수는 부팅 시에만 한 번 실행되는 함수
